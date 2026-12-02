@@ -1,4 +1,4 @@
-# engineering-guardrails
+# vibecoder-backend-guardrails
 
 Skill untuk AI coding agent (Claude Code dan Codex) supaya setiap kali menulis kode ia
 ikut memikirkan hal-hal yang biasanya hanya dipikirkan senior engineer - tanpa harus
@@ -35,16 +35,16 @@ Clone repo ini, lalu jalankan script instalasinya.
 **Windows (PowerShell)**
 
 ```powershell
-git clone https://github.com/<username>/belajar-jadi-be-yang-jago.git
-cd belajar-jadi-be-yang-jago
+git clone https://github.com/RanggaKori195/vibecoder-backend-guardrails.git
+cd vibecoder-backend-guardrails
 .\install.ps1 -AlwaysOn
 ```
 
 **macOS / Linux**
 
 ```sh
-git clone https://github.com/<username>/belajar-jadi-be-yang-jago.git
-cd belajar-jadi-be-yang-jago
+git clone https://github.com/RanggaKori195/vibecoder-backend-guardrails.git
+cd vibecoder-backend-guardrails
 sh install.sh all --always-on
 ```
 
